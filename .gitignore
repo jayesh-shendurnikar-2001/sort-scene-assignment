@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+
+# Vite cache
+frontend/.vite-cache
+frontend/dist
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
